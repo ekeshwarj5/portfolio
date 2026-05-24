@@ -27,7 +27,7 @@ const channels = [
     icon: Linkedin,
     label: "LinkedIn",
     value: "ekeshwar-jhode",
-    href: "https://linkedin.com/in/ekeshwar-jhode",
+    href: "https://www.linkedin.com/in/ekeshwar-jhode-9b53a8195/",
   },
   {
     icon: Code2,

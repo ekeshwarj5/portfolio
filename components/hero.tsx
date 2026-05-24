@@ -138,7 +138,7 @@ export function Hero() {
             <Github size={16} /> GitHub
           </a>
           <a
-            href="https://linkedin.com/in/ekeshwar-jhode"
+            href="https://www.linkedin.com/in/ekeshwar-jhode-9b53a8195/"
             target="_blank"
             rel="noopener"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-white/10 hover:border-iron-400/50 hover:bg-white/5 text-white transition"
